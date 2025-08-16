@@ -1,0 +1,10 @@
+/dataSources/
+/httpRequests/
+/shelf/
+
+/dataSources.local.xml
+/gradle.xml
+/intellij-javadocs-4.0.1.xml
+/misc.xml
+/modules.xml
+/workspace.xml
